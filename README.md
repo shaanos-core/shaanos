@@ -6,6 +6,7 @@
 >  
 > :link: [Back to the Main ShaanOS Site (TR)](https://os.shaanvision.com.tr/)
 
+Community Forum: ([Github Discussions](https://github.com/shaanvision/shaanos/discussions))
 ---
 
 ## ✨ What is ShaanOS?
